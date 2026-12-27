@@ -1,0 +1,12 @@
+node_modules
+.git
+.github
+data
+reports
+jenkins
+results.xml
+report-to-send.json
+test-report.json
+.env
+
+

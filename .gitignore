@@ -1,0 +1,6 @@
+node_modules/
+results.xml
+report-to-send.json
+test-report.json
+data/
+reports/
